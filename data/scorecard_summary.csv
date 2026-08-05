@@ -1,0 +1,10 @@
+metric,value
+Total property records,3000
+Unique owners before cleaning,2902
+Unique owners after golden record,2877
+Duplicate owners resolved,25
+Candidate pairs reviewed,53
+Confirmed merges,25
+Rejected as false positives,28
+EDGAR companies checked,499
+Cross-source matches confirmed,0

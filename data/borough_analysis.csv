@@ -1,0 +1,6 @@
+borough_name,property_count,unique_owners,avg_year_built,avg_floors
+Bronx,600,582,1940.0,2.0
+Brooklyn,600,585,1887.0,2.4
+Manhattan,600,542,1882.0,5.5
+Queens,600,586,1863.0,2.1
+Staten Island,600,591,1919.0,2.0
