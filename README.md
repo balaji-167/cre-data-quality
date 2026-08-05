@@ -1,10 +1,18 @@
-# CRE Owner Data Quality & Entity Resolution
+# Whose property is it, and is it a good investment?
 
-A data research and data quality project on commercial real estate ownership data, built to mirror the work of a Data Quality team: researching entities, cleaning messy records, and revealing ownership hidden by inconsistent data.
+A commercial real estate data project in two parts: cleaning fragmented ownership data to reveal who truly owns what, and an interactive calculator for judging whether a property is a sound investment.
 
-![Data Quality Dashboard](shots/screenshot.png)
 
-*[7-second demo of the dashboard](shots/demo.mp4)*
+
+<img width="1163" height="651" alt="screenshot png" src="https://github.com/user-attachments/assets/3b82f5b9-ed89-4237-8d42-c8fa4ce35bb1" />
+
+
+
+
+*<img width="1280" height="720" alt="demo (1)" src="https://github.com/user-attachments/assets/a9798d80-af1e-4d4f-ae88-f71c94ca9b50" />*
+
+
+
 
 ## Business Problem
 
