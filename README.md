@@ -173,10 +173,13 @@ The second page takes a property's purchase price, income, operating costs and l
 
 ---
 
+## Note
+
+The second Power BI page is an interactive CRE metrics calculator (NOI, Cap Rate, DSCR, Cash-on-Cash) built with sample inputs to demonstrate understanding of core real estate financial metrics.
+
+---
+
 ## About the Author
 
 **Balaji Reddy**
 [LinkedIn](https://linkedin.com/in/balajireddy16) | [GitHub](https://github.com/balaji-167)
-## Note
-
-The second Power BI page is an interactive CRE metrics calculator (NOI, Cap Rate, DSCR, Cash-on-Cash) built with sample inputs to demonstrate understanding of core real estate financial metrics.
